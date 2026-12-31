@@ -19,7 +19,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500&family=Shippori+Mincho:wght@500;700&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap">
-<link rel="stylesheet" href="../assets/css/style.css">
+<link rel="stylesheet" href="../assets/css/style.css?v=2">
 <script>document.documentElement.className += ' js';</script>
 </head>
 <body>
@@ -110,11 +110,11 @@
           </button>
         </li>
         <li>
-          <button class="wcard" type="button" data-work="04-restaurant" aria-haspopup="dialog">
+          <button class="wcard" type="button" data-group="food" aria-haspopup="dialog">
             <span class="wcard__img"><img src="../images/works/04-restaurant-phone.webp" width="420" height="792" alt="" loading="lazy" decoding="async"></span>
             <span class="wcard__body">
               <span class="wcard__genre">飲食店</span>
-              <span class="wcard__more">詳しく見る</span>
+              <span class="wcard__more">9つの業種を見る</span>
             </span>
           </button>
         </li>
@@ -242,6 +242,97 @@
   </div>
 </footer>
 
+<dialog class="wdlg wdlg--list" id="wgroup-food" aria-labelledby="wgroup-food-title">
+  <div class="wdlg__in">
+    <button class="wdlg__close" type="button" aria-label="閉じる" data-close autofocus>×</button>
+    <h2 class="wdlg__title" id="wgroup-food-title">飲食店のサイト</h2>
+    <p class="wdlg__note">架空の店舗を想定したデザイン例です。業種を選んでください。</p>
+    <ul class="wgrid">
+        <li>
+          <button class="wcard" type="button" data-work="r01-cafe" aria-haspopup="dialog">
+            <span class="wcard__img"><img src="../images/works/r01-cafe-phone.webp" width="420" height="792" alt="" loading="lazy" decoding="async"></span>
+            <span class="wcard__body">
+              <span class="wcard__genre">カフェ</span>
+              <span class="wcard__more">詳しく見る</span>
+            </span>
+          </button>
+        </li>
+        <li>
+          <button class="wcard" type="button" data-work="r02-ramen" aria-haspopup="dialog">
+            <span class="wcard__img"><img src="../images/works/r02-ramen-phone.webp" width="420" height="792" alt="" loading="lazy" decoding="async"></span>
+            <span class="wcard__body">
+              <span class="wcard__genre">ラーメン</span>
+              <span class="wcard__more">詳しく見る</span>
+            </span>
+          </button>
+        </li>
+        <li>
+          <button class="wcard" type="button" data-work="r03-italian" aria-haspopup="dialog">
+            <span class="wcard__img"><img src="../images/works/r03-italian-phone.webp" width="420" height="792" alt="" loading="lazy" decoding="async"></span>
+            <span class="wcard__body">
+              <span class="wcard__genre">イタリアン</span>
+              <span class="wcard__more">詳しく見る</span>
+            </span>
+          </button>
+        </li>
+        <li>
+          <button class="wcard" type="button" data-work="r04-izakaya" aria-haspopup="dialog">
+            <span class="wcard__img"><img src="../images/works/r04-izakaya-phone.webp" width="420" height="792" alt="" loading="lazy" decoding="async"></span>
+            <span class="wcard__body">
+              <span class="wcard__genre">居酒屋</span>
+              <span class="wcard__more">詳しく見る</span>
+            </span>
+          </button>
+        </li>
+        <li>
+          <button class="wcard" type="button" data-work="04-restaurant" aria-haspopup="dialog">
+            <span class="wcard__img"><img src="../images/works/04-restaurant-phone.webp" width="420" height="792" alt="" loading="lazy" decoding="async"></span>
+            <span class="wcard__body">
+              <span class="wcard__genre">和食</span>
+              <span class="wcard__more">詳しく見る</span>
+            </span>
+          </button>
+        </li>
+        <li>
+          <button class="wcard" type="button" data-work="r05-bakery" aria-haspopup="dialog">
+            <span class="wcard__img"><img src="../images/works/r05-bakery-phone.webp" width="420" height="792" alt="" loading="lazy" decoding="async"></span>
+            <span class="wcard__body">
+              <span class="wcard__genre">ベーカリー</span>
+              <span class="wcard__more">詳しく見る</span>
+            </span>
+          </button>
+        </li>
+        <li>
+          <button class="wcard" type="button" data-work="r06-sweets" aria-haspopup="dialog">
+            <span class="wcard__img"><img src="../images/works/r06-sweets-phone.webp" width="420" height="792" alt="" loading="lazy" decoding="async"></span>
+            <span class="wcard__body">
+              <span class="wcard__genre">スイーツ</span>
+              <span class="wcard__more">詳しく見る</span>
+            </span>
+          </button>
+        </li>
+        <li>
+          <button class="wcard" type="button" data-work="r07-yakiniku" aria-haspopup="dialog">
+            <span class="wcard__img"><img src="../images/works/r07-yakiniku-phone.webp" width="420" height="792" alt="" loading="lazy" decoding="async"></span>
+            <span class="wcard__body">
+              <span class="wcard__genre">焼肉</span>
+              <span class="wcard__more">詳しく見る</span>
+            </span>
+          </button>
+        </li>
+        <li>
+          <button class="wcard" type="button" data-work="r08-chuka" aria-haspopup="dialog">
+            <span class="wcard__img"><img src="../images/works/r08-chuka-phone.webp" width="420" height="792" alt="" loading="lazy" decoding="async"></span>
+            <span class="wcard__body">
+              <span class="wcard__genre">町中華</span>
+              <span class="wcard__more">詳しく見る</span>
+            </span>
+          </button>
+        </li>
+    </ul>
+  </div>
+</dialog>
+
 <dialog class="wdlg" id="wdlg" aria-labelledby="wdlg-title">
   <div class="wdlg__in">
     <button class="wdlg__close" type="button" aria-label="閉じる" data-close autofocus>×</button>
@@ -265,6 +356,6 @@
 </dialog>
 
 <script src="../assets/js/main.js" defer></script>
-<script src="../assets/js/works.js" defer></script>
+<script src="../assets/js/works.js?v=2" defer></script>
 </body>
 </html>
