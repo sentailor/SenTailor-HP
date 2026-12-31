@@ -623,3 +623,7 @@ html:has(.wdlg[open]) { overflow: hidden; }
   html { scroll-behavior: auto; }
   *, *::before, *::after { transition: none !important; animation: none !important; }
 }
+
+/* 制作例：業種の一覧（飲食店） */
+.wdlg--list .wgrid { margin-top: 22px; }
+.wdlg--list .wcard { width: 100%; height: 100%; }
